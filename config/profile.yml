@@ -1,0 +1,87 @@
+# =============================================================================
+# 个人求职档案 - profile.yml
+# 最后更新: 2026-05-21
+# =============================================================================
+
+# --- 基本信息 ---
+name: "连秦国"
+target_role: "AI安全工程师 / 信息安全工程师"
+experience_years: 1
+education: "本科（专升本在读）"
+
+# --- 联系方式 ---
+contact:
+  phone: "18193606343"
+  email: "810610504@qq.com"
+
+# --- 技能栈 ---
+skills_primary:
+  - Python
+  - AI Security
+  - LangChain
+  - RAG
+  - C语言
+
+skills_secondary:
+  - OpenClaw
+  - OWASP LLM Top 10
+  - 网络攻防
+  - 提示词注入测试
+  - 对抗样本
+  - ps-fuzz
+  - AI安全测试环境搭建
+
+# --- 研究方向 ---
+research_focus: "AI安全（AI Security）"
+research_details:
+  - "系统学习OWASP LLM Top 10风险框架"
+  - "掌握提示词注入、对抗样本、数据投毒等攻击原理"
+  - "具备扎实的网络攻防基础"
+  - "能独立搭建AI安全测试环境"
+  - "使用ps-fuzz等工具进行自动化评估"
+
+# --- 项目亮点 ---
+highlights:
+  - project: "中国国际大学生创新大赛（2025）甘肃省分赛"
+    role: "核心成员"
+    outcome: "金奖"
+  - project: "第四届甘肃省大学生网络安全竞赛"
+    role: "参赛选手"
+    outcome: "信息安全实践赛二等奖"
+  - project: "第四届'长城杯'信息安全铁人三项赛"
+    role: "参赛选手"
+    outcome: "三等奖（高职组）"
+  - project: "华为ICT大赛2022-2023"
+    role: "参赛选手"
+    outcome: "甘肃省实践赛三等奖"
+  - project: "2023年中银杯甘肃省职业院校技能大赛"
+    role: "参赛选手"
+    outcome: "银奖"
+
+# --- 薪资期望（万元/年）---
+expected_salary:
+  min: 15
+  max: 25
+
+# --- 地点偏好 ---
+preferred_cities:
+  - "兰州"
+  - "西安"
+  - "成都"
+  - "北京"
+
+remote_options:
+  - "完全远程"
+  - "混合办公"
+
+# --- 排除项 ---
+avoid:
+  - "销售"
+  - "客服"
+  - "纯开发（非安全方向）"
+
+# --- 打招呼模板 ---
+greeting_templates:
+  default: "您好，我是一名信息安全专业的学生，研究方向为AI安全，在网络安全竞赛中获得过多项省级奖项，期待与您沟通。"
+  concise: "您好，对该岗位很感兴趣，我的背景是信息安全+AI安全。"
+  detailed: "您好，我专注于AI安全方向，系统学习过OWASP LLM Top 10框架，持有网络安全竞赛省级金奖、二等奖等多奖项，希望有机会进一步交流。"

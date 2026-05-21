@@ -1,0 +1,62 @@
+# =============================================================================
+# 评分阈值与自动化闸门 - thresholds.yml
+# =============================================================================
+
+# --- 评分权重 ---
+scoring:
+  weights:
+    skill_match: 0.30
+    salary_match: 0.25
+    location_match: 0.15
+    growth: 0.15
+    culture: 0.15
+
+  grades:
+    S:
+      min: 4.8
+      action: "自动生成简历+推送通知"
+    A:
+      min: 4.0
+      max: 4.79
+      action: "加入投递队列，等待确认"
+    B:
+      min: 3.0
+      max: 3.99
+      action: "推送通知，建议投递"
+    C:
+      min: 2.0
+      max: 2.99
+      action: "仅记录，不推送"
+    D:
+      min: 0
+      max: 1.99
+      action: "自动过滤"
+
+# --- 搜索配置 ---
+search:
+  max_results_per_platform: 50
+  cache_ttl_minutes: 120
+  parallel_platforms: true
+  platforms:
+    - boss_zhipin
+    - lagou
+    - liepin
+
+# --- 投递限制 ---
+apply:
+  max_per_day: 20
+  cooldown_hours: 24
+  delay:
+    min_seconds: 1.5
+    max_seconds: 3.0
+  batch_greet_max: 10
+
+# --- 审批模式 ---
+approval:
+  mode: "manual"  # manual | auto_safe | auto_all
+
+# --- 追踪配置 ---
+tracker:
+  auto_record: true
+  weekly_report_day: "Monday"
+  weekly_report_time: "09:00"

@@ -1,0 +1,14 @@
+# Cache
+cache/
+*.cache
+# Temp
+*~
+*.swp
+# OS
+.DS_Store
+Thumbs.db
+# Output
+output/
+*.pdf
+*.aux
+*.log

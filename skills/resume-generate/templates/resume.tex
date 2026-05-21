@@ -1,0 +1,87 @@
+% =============================================================================
+% LaTeX 简历 - 连秦国 | AI安全/信息安全
+% 编译: tectonic resume.tex 或 xelatex resume.tex
+% =============================================================================
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+\definecolor{primary}{RGB}{25, 55, 109}
+\definecolor{accent}{RGB}{0, 119, 182}
+
+\titleformat{\section}{\large\bfseries\color{primary}}{}{0em}{}[\color{accent}\rule{\textwidth}{0.4pt}]
+\titlespacing{\section}{0pt}{12pt}{4pt}
+
+\newcommand{\name}[1]{\centerline{\Huge\bfseries\color{primary} #1}}
+\newcommand{\contact}[1]{\centerline{\small #1}}
+\newcommand{\summary}[1]{\vspace{6pt}\small\textbf{Profile:} #1\vspace{4pt}}
+
+\newenvironment{experience}{%
+    \begin{itemize}[leftmargin=*,nosep,label={}]
+}{%
+    \end{itemize}
+}
+\newcommand{\expitem}[4]{%
+    \item \textbf{#1} \hfill \textit{#2} \*
+    \small{#3} \*
+    \footnotesize{#4}\vspace{4pt}
+}
+
+\begin{document}
+
+\name{连秦国}
+\contact{电话: 18193606343 | 邮箱: 810610504@qq.com}
+\vspace{8pt}
+
+\summary{信息安全专业本科在读，以AI安全为研究方向。系统学习OWASP LLM Top 10风险框架，掌握提示词注入、对抗样本等攻击原理。连续两年综测排名专业第一，获多项省级竞赛奖项。}
+
+\section{教育背景}
+\begin{experience}
+\expitem{兰州资源环境职业技术大学}{2024.9 - 2026.6}
+{信息安全与管理 | 本科（专升本）}{综测排名专业第一}
+\expitem{兰州资源环境职业技术大学}{2021.9 - 2024.6}
+{信息安全工程 | 大专}{}
+\end{experience}
+
+\section{技术技能}
+\begin{itemize}[leftmargin=*,nosep]
+\item \textbf{安全:} AI安全测试, OWASP LLM Top 10, 提示词注入, 对抗样本, 数据投毒, 网络攻防
+\item \textbf{开发:} Python, C, LangChain, RAG, OpenClaw
+\item \textbf{工具:} ps-fuzz, AI安全测试环境搭建
+\end{itemize}
+
+\section{竞赛获奖}
+\begin{experience}
+\expitem{中国国际大学生创新大赛（2025）}{2025.9}
+{甘肃省分赛 - 金奖}{}
+\expitem{2025年创新创业大赛}{2025.8-2025.10}
+{甘肃省分赛 - 金奖}{}
+\expitem{第四届甘肃省大学生网络安全竞赛}{2025.9-2025.10}
+{信息安全实践赛 - 二等奖}{}
+\expitem{第四届"长城杯"信息安全铁人三项赛}{2023.3}
+{高职组 - 三等奖}{}
+\expitem{华为ICT大赛2022-2023}{2022.11-2022.12}
+{甘肃省实践赛 - 三等奖}{}
+\expitem{2023年中银杯甘肃省职业院校技能大赛}{2022.10-2023.6}
+{银奖}{}
+\expitem{2022年全国行业职业技能竞赛}{2022.5-2023.1}
+{"亚美柏科杯"数据安全管理员 - 三等奖}{}
+\end{experience}
+
+\section{在校经历}
+\begin{experience}
+\expitem{团支书 / 副班长}{2021.9 - 2026.6}
+{信息安全工程专业及信息安全与管理专业}{连续担任两届团支书，协调班级事务}
+\expitem{梵音学社 - 社长}{2021.10 - 2024.6}
+{组织文艺活动}{组织场次15+，影响人数6000+，代表学校参加文艺汇演}
+\expitem{信息工程学院网络攻防社 - 副社长}{2022.3 - 2024.6}
+{信息安全竞赛与普及}{组织高校信息安全比赛，开展普及讲座，参与人数1000+}
+\end{experience}
+
+\end{document}
